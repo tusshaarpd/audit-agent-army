@@ -1,0 +1,22 @@
+{
+  "name": "audit-agent-army",
+  "version": "1.0.0",
+  "description": "Six Claude Code agents that run an internal audit: risk-based planner (risk and control matrix), controls tester (design and operating effectiveness), full-population audit analytics, IT general controls auditor, fraud examiner, and audit reporter with an audit-committee deck, orchestrated by /audit with human gates. Read-only, authorised scope only.",
+  "author": {
+    "name": "Tushar Prasad",
+    "url": "https://github.com/tusshaarpd"
+  },
+  "homepage": "https://github.com/tusshaarpd/audit-agent-army",
+  "repository": "https://github.com/tusshaarpd/audit-agent-army",
+  "license": "MIT",
+  "keywords": [
+    "internal-audit",
+    "controls",
+    "sox",
+    "itgc",
+    "fraud",
+    "audit-analytics",
+    "agents",
+    "claude-code"
+  ]
+}

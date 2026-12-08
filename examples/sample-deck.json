@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "footer": "Harbor Logistics (fictional example)",
+    "confidentiality": "Illustrative example with made-up data. Not a real company."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Procure-to-pay audit FY25: controls need improvement; 4.1 Cr of possible duplicate payments to recover",
+      "subtitle": "Internal audit report - audit committee summary",
+      "date": "Audit committee meeting - draft pending management responses"
+    },
+    {
+      "type": "exec_summary",
+      "tracker": "Executive summary",
+      "sticker": "Draft",
+      "title": "Opinion: needs improvement - approval controls work, but vendor master and payment checks do not",
+      "governing_thought": "Testing all 186,000 payments, not a sample, found issues a sample would have missed; two high findings need action within 60 days",
+      "points": [
+        {
+          "headline": "Possible duplicate payments of 4.1 Cr (31 cases)",
+          "support": [
+            "Invoice numbers keyed differently for the same invoice",
+            "No system duplicate check on invoice number variants"
+          ]
+        },
+        {
+          "headline": "37 leavers still had ERP access; 9 used it after leaving",
+          "support": [
+            "HR leaver feed to IT is manual and weekly",
+            "Access reviews done, but not acted on"
+          ]
+        },
+        {
+          "headline": "24 split purchases just under the 5 lakh approval limit",
+          "support": [
+            "Clustered in two buying teams",
+            "Total value 3.2 Cr"
+          ]
+        },
+        {
+          "headline": "What works: PO approvals and three-way match for stock items",
+          "support": [
+            "Design and operating effectiveness confirmed on 45 samples",
+            "No exceptions in bank reconciliations"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "kpi",
+      "tracker": "Scope and coverage",
+      "sticker": "Draft",
+      "title": "Every payment in the year was tested, and 96 of 1,240 exceptions survived triage",
+      "source": "Illustrative example data; audit analytics on FY25 AP and payment data, reconciled to the GL",
+      "items": [
+        {
+          "value": "100%",
+          "label": "of 186,000 payments tested (1,450 Cr)"
+        },
+        {
+          "value": "96",
+          "label": "exceptions after triage (from 1,240)"
+        },
+        {
+          "value": "4.1 Cr",
+          "label": "possible duplicate payments",
+          "delta": "recovery under way",
+          "good": false
+        },
+        {
+          "value": "2 / 3 / 2",
+          "label": "high / medium / low findings"
+        }
+      ],
+      "bullets": [
+        "1,144 exceptions were explained (recurring payments, credit-note reversals) and are documented",
+        "3 vendor-employee matches were referred to the chief audit executive under policy"
+      ]
+    },
+    {
+      "type": "chart",
+      "tracker": "Analytics",
+      "sticker": "Draft",
+      "title": "Duplicate payments and split purchases account for over half of the confirmed exceptions",
+      "chart": "bar",
+      "unit": "Exceptions after triage, count",
+      "categories": [
+        "Possible duplicate payments",
+        "Split purchases",
+        "Payment before approval",
+        "Three-way match breaks",
+        "Vendor-employee matches"
+      ],
+      "series": [
+        {
+          "name": "Exceptions",
+          "values": [
+            31,
+            24,
+            22,
+            16,
+            3
+          ]
+        }
+      ],
+      "highlight": [
+        0,
+        1
+      ],
+      "source": "Illustrative example data; analytics scripts in audit/analytics/",
+      "takeaways": [
+        "Duplicates: 4.1 Cr",
+        "Splits: 3.2 Cr, two teams",
+        "Vendor-employee matches: referred, not concluded"
+      ]
+    },
+    {
+      "type": "matrix_2x2",
+      "tracker": "Findings",
+      "sticker": "Draft",
+      "title": "Two findings combine high likelihood and high impact and need action within 60 days",
+      "x_label": "Likelihood",
+      "y_label": "Impact",
+      "quadrants": [
+        "Monitor",
+        "Act now",
+        "Accept or improve",
+        "Fix the control"
+      ],
+      "items": [
+        {
+          "label": "F1 Duplicate payments",
+          "x": 0.8,
+          "y": 0.85,
+          "size": 0.8,
+          "highlight": true
+        },
+        {
+          "label": "F2 Leavers' access",
+          "x": 0.7,
+          "y": 0.75,
+          "size": 0.6,
+          "highlight": true
+        },
+        {
+          "label": "F3 Split purchases",
+          "x": 0.75,
+          "y": 0.4,
+          "size": 0.5
+        },
+        {
+          "label": "F4 Vendor master changes",
+          "x": 0.35,
+          "y": 0.7,
+          "size": 0.5
+        },
+        {
+          "label": "F5 Payment before approval",
+          "x": 0.6,
+          "y": 0.3,
+          "size": 0.4
+        },
+        {
+          "label": "F6 Policy out of date",
+          "x": 0.25,
+          "y": 0.2,
+          "size": 0.3
+        },
+        {
+          "label": "F7 Report review",
+          "x": 0.15,
+          "y": 0.35,
+          "size": 0.3
+        }
+      ],
+      "source": "Illustrative example data; ratings per the internal audit methodology",
+      "takeaways": [
+        "F1, F2 rated High",
+        "F3, F4, F5 rated Medium",
+        "F6, F7 rated Low"
+      ]
+    },
+    {
+      "type": "table",
+      "tracker": "Actions",
+      "sticker": "Draft",
+      "title": "Management has agreed owners and dates for every finding; two are due within 60 days",
+      "headers": [
+        "#",
+        "Finding",
+        "Rating",
+        "Owner",
+        "Due"
+      ],
+      "rows": [
+        [
+          "F1",
+          "No duplicate-invoice check on number variants",
+          "High",
+          "Head of AP",
+          "30 days"
+        ],
+        [
+          "F2",
+          "Leavers keep ERP access",
+          "High",
+          "CIO and CHRO",
+          "60 days"
+        ],
+        [
+          "F3",
+          "Split purchases under approval limit",
+          "Medium",
+          "CPO",
+          "90 days"
+        ],
+        [
+          "F4",
+          "Vendor bank changes not verified by call-back",
+          "Medium",
+          "Head of AP",
+          "90 days"
+        ],
+        [
+          "F5",
+          "Payments released before approval",
+          "Medium",
+          "Treasury",
+          "90 days"
+        ],
+        [
+          "F6",
+          "Procurement policy not updated since FY21",
+          "Low",
+          "CPO",
+          "6 months"
+        ],
+        [
+          "F7",
+          "Exception report reviewed without evidence",
+          "Low",
+          "Controller",
+          "6 months"
+        ]
+      ],
+      "highlight_rows": [
+        0,
+        1
+      ],
+      "col_widths": [
+        0.5,
+        4,
+        1,
+        1.6,
+        1.1
+      ],
+      "source": "Illustrative example data; draft management action plans, to be confirmed",
+      "left_cols": [
+        1
+      ]
+    },
+    {
+      "type": "bullets",
+      "tracker": "Next steps",
+      "title": "We ask the audit committee to note the opinion and track two high actions monthly",
+      "bullets": [
+        {
+          "text": "**Recover** the 4.1 Cr of possible duplicate payments and confirm each case",
+          "sub": [
+            "Owner: CFO. Status to the committee monthly"
+          ]
+        },
+        {
+          "text": "**Automate** the HR-to-IT leaver feed and remove access on the leaving date",
+          "sub": [
+            "Owner: CIO. Internal audit retests in Q2"
+          ]
+        },
+        {
+          "text": "**Run** the duplicate and split-purchase analytics monthly as a continuous control",
+          "sub": [
+            "Owner: Controller, with internal audit oversight"
+          ]
+        }
+      ]
+    }
+  ]
+}

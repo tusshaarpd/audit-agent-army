@@ -1,0 +1,14 @@
+{
+  "name": "audit-agent-army",
+  "owner": {
+    "name": "Tushar Prasad",
+    "url": "https://github.com/tusshaarpd"
+  },
+  "plugins": [
+    {
+      "name": "audit-agent-army",
+      "source": "./",
+      "description": "Audit planner, controls tester, analytics, IT auditor, fraud examiner and reporter agents plus the /audit orchestrator."
+    }
+  ]
+}
